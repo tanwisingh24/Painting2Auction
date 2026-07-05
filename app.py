@@ -11,7 +11,7 @@ import numpy as np
 import streamlit as st
 import tensorflow as tf
 
-from models.architecture import build_all_models
+from architecture import build_all_models
 from utils import load_and_preprocess_image, build_price_sequence, denormalize_price
 
 SEQ_LEN = 10
